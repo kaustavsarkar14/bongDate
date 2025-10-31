@@ -51,7 +51,7 @@ const EnterPhoneNumber = () => {
         // 4. User EXISTS
         console.log("Phone number found. Navigating to OTP verification...");
         // Navigate to the OTP verification page, passing the phone number
-        router.replace("OTPVerification");
+        router.push("ValidateOTP");
       }
     } catch (error) {
       console.error("Error checking phone number: ", error);

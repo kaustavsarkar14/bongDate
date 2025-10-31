@@ -19,11 +19,11 @@ export const AuthContextProvider = ({ children }) => {
     setIsAuthenticated(false)
     const unsub = onAuthStateChanged(auth, (user) => {
       if (user) {
-        // setUser(user);
-        // setIsAuthenticated(true);
+        setUser(user);
+        setIsAuthenticated(true);
       } else {
-        // setUser(null);
-        // setIsAuthenticated(false);
+        setUser(null);
+        setIsAuthenticated(false);
       }
     });
   }, []);
@@ -44,9 +44,6 @@ export const AuthContextProvider = ({ children }) => {
   const OTPLogin = async (phoneNumber, recaptchaVerifier) => {
     console.log("OTPLogin function called for:", phoneNumber);
     try {
-      // *** THIS IS THE FIX ***
-      // Call the imported function, passing `auth` as the first argument
-      // and the verifier as the third.
       const confirmation = await signInWithPhoneNumber(
         auth,
         phoneNumber,

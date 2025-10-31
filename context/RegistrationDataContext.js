@@ -11,8 +11,11 @@ const initialState = {
   gender: "",
   oppositeGenderPreference: [],
   intentions: [],
-  preference: "",
-  idCardUrl: "", 
+  interests: [],
+  religion: "", 
+  politics: "",
+  faceVerified: false,
+  faceVerificationPhotoURL: "",
   audioIntroUrl: "", 
 };
 

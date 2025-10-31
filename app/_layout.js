@@ -20,7 +20,7 @@ const MainLayout = () => {
     }
   }, [isAuthenticated]);
 
-  return <Stack />;
+  return <Stack screenOptions={{ headerShown: false }} />;
 };
 
 export default function RootLayout() {
