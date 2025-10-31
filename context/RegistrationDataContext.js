@@ -9,6 +9,8 @@ const initialState = {
   name: "",
   birthdate: "",
   gender: "",
+  oppositeGenderPreference: [],
+  intentions: [],
   preference: "",
   idCardUrl: "", 
   audioIntroUrl: "", 
